@@ -1,5 +1,9 @@
 # Stencil App
 
+<p align="center">
+  <img src="assets/covershot.png" alt="Stencil App preview" width="600" />
+</p>
+
 StencilJS web component app. Dark charcoal + warm gold design system.
 Agent-driven development workflow with ESLint, Prettier, and Husky.
 
