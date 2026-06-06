@@ -1,0 +1,22 @@
+:host {
+  display: block;
+  min-height: 100dvh;
+  background-color: var(--color-base);
+}
+
+.shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+
+.main {
+  flex: 1;
+  padding-top: var(--navbar-height-mobile);
+}
+
+@media (min-width: 768px) {
+  .main {
+    padding-top: var(--navbar-height-desktop);
+  }
+}
